@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Максим — лист героя</title>
+<meta name="claude:search" content="Карточка персонажа в духе фэнтезийной RPG: характеристики, навыки, особенности, инвентарь и квест. Предметы открываются по нажатию. Тёмный фон и золотые рамки.">
+<style>
+:root{--bg:#14100e;--panel:#1f1916;--gold:#c9a45c;--text:#eadfc8;--muted:#a8977a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 50% 0,#33261c,var(--bg) 60%);background-color:var(--bg);color:var(--text);font:16px/1.45 Georgia,"Times New Roman",serif;padding:16px}
+main{max-width:440px;margin:0 auto}
+section{background:var(--panel);border:1px solid var(--gold);outline:1px solid #6b5530;outline-offset:3px;border-radius:4px;padding:16px;margin-bottom:18px}
+h1{font-size:32px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+h2{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:12px}
+.sub{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.box{border:1px solid #6b5530;border-radius:4px;text-align:center;padding:8px 2px}
+.box b{display:block;font-size:24px}
+.box span{font-size:12px;color:var(--muted)}
+li{list-style:none;display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #3a2f25}
+li b{color:var(--gold);white-space:nowrap}
+p+p{margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<section style="text-align:center">
+<svg viewBox="0 0 120 120" width="150" height="150" role="img" aria-label="Герб: горы, солнце и дорога">
+<circle cx="60" cy="60" r="56" fill="#26303a" stroke="#c9a45c" stroke-width="3"/>
+<circle cx="60" cy="42" r="13" fill="#c9a45c"/>
+<path d="M12 85 42 47 62 72 80 52 108 85Z" fill="#3f5a45"/>
+<path d="M17 92Q60 70 103 92Q86 114 60 116Q34 114 17 92Z" fill="#1c1a19"/>
+<path d="M60 86v7M60 99v9" stroke="#c9a45c" stroke-width="3"/>
+</svg>
+<h1>Максим</h1>
+<div class="sub">Человек · Исследователь-Автолюбитель · <span id="lvl">26</span> уровень</div>
+<div style="color:var(--gold);margin-top:6px">⚜ Семья #GAUJAFICATION ⚜</div>
+</section>
+
+<section>
+<div class="grid">
+<div class="box"><b>71</b><span>Здоровье</span></div>
+<div class="box"><b>10</b><span>Класс брони</span></div>
+<div class="box"><b>9 м</b><span>Скорость</span></div>
+</div>
+</section>
+
+<section>
+<h2>Характеристики</h2>
+<div class="grid">
+<div class="box"><span>СИЛА</span><b>12<small style="font-size:13px;color:var(--muted)"> / 20</small></b><div style="height:4px;background:#3a2f25;margin:4px 8px 0"><div style="height:4px;background:var(--gold);width:60%"></div></div></div>
+<div class="box"><span>ЛОВКОСТЬ</span><b>10<small style="font-size:13px;color:var(--muted)"> / 20</small></b><div style="height:4px;background:#3a2f25;margin:4px 8px 0"><div style="height:4px;background:var(--gold);width:50%"></div></div></div>
+<div class="box"><span>ВЫНОСЛИВОСТЬ</span><b>16<small style="font-size:13px;color:var(--muted)"> / 20</small></b><div style="height:4px;background:#3a2f25;margin:4px 8px 0"><div style="height:4px;background:var(--gold);width:80%"></div></div></div>
+<div class="box"><span>ИНТЕЛЛЕКТ</span><b>13<small style="font-size:13px;color:var(--muted)"> / 20</small></b><div style="height:4px;background:#3a2f25;margin:4px 8px 0"><div style="height:4px;background:var(--gold);width:65%"></div></div></div>
+<div class="box"><span>МУДРОСТЬ</span><b>15<small style="font-size:13px;color:var(--muted)"> / 20</small></b><div style="height:4px;background:#3a2f25;margin:4px 8px 0"><div style="height:4px;background:var(--gold);width:75%"></div></div></div>
+<div class="box"><span>ХАРИЗМА</span><b>11+<small style="font-size:13px;color:var(--muted)"> / 20</small></b><div style="height:4px;background:#3a2f25;margin:4px 8px 0"><div style="height:4px;background:var(--gold);width:55%"></div></div></div>
+</div>
+</section>
+
+<section>
+<h2>Навыки</h2>
+<ul>
+<li>Скрытность <b>+1</b></li>
+<li>Убеждение <b>+2</b></li>
+<li>Внимательность <b>+2</b></li>
+<li>Вождение <b>+2</b></li>
+<li>Проницательность <b>+1</b></li>
+<li>Анализирование <b>+3</b></li>
+</ul>
+</section>
+
+<section>
+<h2>Особенности</h2>
+<p><b>Авто-истории.</b> После рассказов об авто появляется желание сбежать.</p>
+<p><b>Зов природы.</b> После прогулки в лесу полностью восстанавливает силы.</p>
+<p><b>Узы семьи.</b> Рядом со своими из #GAUJAFICATION получает преимущество на любые проверки.</p>
+</section>
+
+<section>
+<h2>Уязвимость</h2>
+<p>Иногда ухожу в себя и много анализирую. Нужно немного времени, чтобы вернуться.</p>
+</section>
+
+<section>
+<h2>Инвентарь</h2>
+<style>
+details{border:1px solid #6b5530;border-radius:4px;padding:10px;margin-bottom:8px}
+summary{cursor:pointer}
+details p{color:var(--muted);margin-top:8px}
+</style>
+<details><summary>🍺 Открывашка GAUJA</summary><p>Открывает пиво без всяких возможных затруднений.</p></details>
+<details><summary>📱 Телефон</summary><p>Документирует самые красивые моменты жизни.</p></details>
+<details><summary>🎧 Наушники</summary><p>Воспроизводят любые частоты, прослушиваемые человечеством.</p></details>
+<details><summary>💰 Деньги</summary><p>Всегда присутствуют и покупают то, что покупается.</p></details>
+</section>
+
+<section>
+<h2>Главный квест</h2>
+<p><b>"Старая Легенда"</b><br>Добыть Dodge Charger 1970 года выпуска.</p>
+<p class="sub">Статус: в пути.</p>
+</section>
+</main>
+<script>
+// уровень = полный возраст, день рождения 26.03.2000
+const now = new Date();
+let age = now.getFullYear() - 2000;
+if (now.getMonth() < 2 || (now.getMonth() === 2 && now.getDate() < 26)) age--;
+document.getElementById('lvl').textContent = age;
+</script>
+</body>
+</html>
